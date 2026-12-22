@@ -66,7 +66,7 @@ local exit_code="%(?,,C:%{$fg[red]%}%?%{$reset_color%})"
 # $
 PROMPT="
 %{$fg[green]%}➜ %n@%m: %{$reset_color%}\
-%{$fg[yellow]%}%~%{$reset_color%}\
+%{$fg[cyan]%}%~%{$reset_color%}\
 ${hg_info}\
 ${git_info}\
 ${svn_info}\
