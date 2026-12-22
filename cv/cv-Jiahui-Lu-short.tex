@@ -1,0 +1,47 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Awesome Resume/CV (1-Page Short Version)
+% XeLaTeX Template
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[11pt, a4paper]{styles/awesome-cv}
+
+\geometry{left=2cm, top=1.5cm, right=2cm, bottom=1.8cm, footskip=.5cm}
+
+\fontdir[fonts/]
+
+\colorlet{awesome}{awesome-orange}
+
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+%----------------------------------------------------------------------------------------
+%	PERSONAL INFORMATION
+%----------------------------------------------------------------------------------------
+
+\name{Jiahui}{Lu}
+\mobile{(+1) 404-429-2362}
+\email{lujiahui1@hotmail.com}
+\homepage{alanwap.github.io}
+\github{AlanWaP}
+\linkedin{AlanWaP}
+
+\makecvfooter{}{Jiahui Lu}{\thepage}
+
+%----------------------------------------------------------------------------------------
+
+\begin{document}
+
+\makecvheader
+
+%----------------------------------------------------------------------------------------
+%	SHORT RESUME CONTENT (Work Experience first)
+%----------------------------------------------------------------------------------------
+
+\input{cv-sections/work.tex}
+\input{cv-sections/education.tex}
+\input{cv-sections/highlights-short.tex}
+
+%----------------------------------------------------------------------------------------
+
+\end{document}
