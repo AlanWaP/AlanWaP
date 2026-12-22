@@ -14,7 +14,8 @@ Secrets live in `~/.zshrc.secrets`, so `~/.zshrc` is safe to read in full.
 
 ## Design & Architecture Playbook
 
-Before starting a new feature design, HLD/Tech Spec, API contract, async workflow, or multi-service rollout, read `~/.pi/agent/design-playbook.md`.
+- Before starting a new feature design, HLD/Tech Spec, API contract, async workflow, or multi-service rollout, read `~/.pi/agent/design-playbook.md`.
+- If working for Cresta and `~/.pi/agent/cresta-playbook.md` exists, read it at the start of the session for Cresta-specific conventions and rollout rules.
 
 ## Low-Level Design, Coding Style & Testing
 
