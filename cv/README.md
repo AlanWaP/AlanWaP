@@ -4,7 +4,8 @@ LaTeX source and compiled PDF (`cv-Jiahui-Lu.pdf`) for Jiahui Lu's CV, based on 
 
 ## Structure
 
-- `cv-Jiahui-Lu.tex` — main entry point (header, personal info, and section includes)
+- `cv-Jiahui-Lu.tex` — full multi-page CV (Education, Work Experience, Research, Publications, Honors, Extracurricular)
+- `cv-Jiahui-Lu-short.tex` — 1-page job-application resume (Work Experience first, Education, Selected Honors & Publications)
 - `cv-sections/` — individual sections (`education.tex`, `work.tex`, `research.tex`, `publication.tex`, `honors.tex`, `extracurricular.tex`, etc.)
 - `styles/` — Awesome-CV class (`awesome-cv.cls`) and FontAwesome style (`fontawesome.sty`)
 - `fonts/` — bundled Roboto, Source Sans Pro, and FontAwesome fonts
@@ -19,6 +20,7 @@ This template requires **XeLaTeX** (all paths and fonts are relative and cross-p
 brew install tectonic   # one-time setup
 cd cv
 tectonic cv-Jiahui-Lu.tex
+tectonic cv-Jiahui-Lu-short.tex
 ```
 
 ### Windows (TeXstudio)
